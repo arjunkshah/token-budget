@@ -1,0 +1,18 @@
+name: token-budget
+description: SuperCompress token budgeting for coding agents. Compress context before every LLM turn to save costs.
+version: 0.1.0
+author: arjunkshah
+homepage: https://supercompress.vercel.app
+repository: https://github.com/arjunkshah/token-budget
+install:
+  pip:
+    - supercompress
+config:
+  budget_ratio:
+    type: float
+    default: 0.35
+    description: Target compression ratio (0.1-1.0). Lower = more compression.
+  oracle_mode:
+    type: boolean
+    default: true
+    description: When true, preserves lines containing answer information.
